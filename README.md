@@ -31,6 +31,7 @@ Full reproducible code and embedded outputs are in [`Software/notebooks/sil_10su
 
 ![Post-DSP Berger Effect and 10-Subject Decoding](Hardware/Simulations/Plots/sil_alpha_decoding.png.png)
 
+![ADS1298 8-Channel EEG PCB](Hardware/PCB/pcb%20for%20eeg.png)
 ## Repository Layout
 
 - `Hardware/PCB/` — KiCad 10 schematic, board layout, custom `ADS1298` symbol library, fabrication Gerbers, BOM, and pick-and-place files.
