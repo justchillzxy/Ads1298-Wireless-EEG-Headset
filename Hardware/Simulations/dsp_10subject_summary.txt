@@ -1,0 +1,5 @@
+=== 10-Subject PhysioNet EEGMMIDB DSP Summary (Subjects 1-10, Run 2) ===
+Combined 50 Hz Attenuation (Notch + 1-40 Hz BP) : 59.38 ± 4.40 dB
+Motion-Event Detection                          : 100.0% (sample recall: 94.8 ± 0.0%)
+Clean-EEG False-Block Rate                      : 1.22 ± 0.13%
+Streaming Packet Latency (Median / P99)         : 0.189 ms / 1.038 ms (budget: 37.5 ms @ 160 Hz, 40.0 ms @ 250 Hz)

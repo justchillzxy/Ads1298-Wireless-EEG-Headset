@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "ADS1298_EEG")(type "KiCad")(uri "${KIPRJMOD}/ADS1298_EEG.kicad_sym")(options "")(descr "Project ADS1298IPAG Symbol"))
+)
