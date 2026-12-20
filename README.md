@@ -29,7 +29,7 @@ Before soldering and testing the live board, I validated the streaming DSP casca
 
 Full reproducible code and embedded outputs are in [`Software/notebooks/sil_10subject_verification.ipynb`](Software/Notebook/sil_10subject_verification.ipyn.ipynb).
 
-![Post-DSP Berger Effect and 10-Subject Decoding](Hardware/Simulations/plots/sil_alpha_decoding.png)
+![Post-DSP Berger Effect and 10-Subject Decoding](Hardware/Simulations/Plots/sil_alpha_decoding.png.png)
 
 ## Repository Layout
 
