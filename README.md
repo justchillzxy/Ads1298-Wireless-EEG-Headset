@@ -27,7 +27,7 @@ Before soldering and testing the live board, I validated the streaming DSP casca
 | Occipital Alpha Modulation (Eyes Closed vs. Open, `O1/O2`) | `+7.93 ± 4.53 dB` |
 | 5-Fold CV Alpha Decoding Accuracy | `80.1 ± 16.6%` (median `86.1%`, ROC-AUC `0.835 ± 0.174`) |
 
-Full reproducible code and embedded outputs are in [`Software/notebooks/sil_10subject_verification.ipynb`](Software/notebooks/sil_10subject_verification.ipynb).
+Full reproducible code and embedded outputs are in [`Software/notebooks/sil_10subject_verification.ipynb`]([Software/notebooks/sil_10subject_verification.ipynb](https://github.com/justchillzxy/Ads1298-Wireless-EEG-Headset/blob/main/Software/Notebook/sil_10subject_verification.ipyn.ipynb)).
 
 ![Post-DSP Berger Effect and 10-Subject Decoding](Hardware/Simulations/plots/sil_alpha_decoding.png)
 
